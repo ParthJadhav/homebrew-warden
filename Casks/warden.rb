@@ -1,10 +1,10 @@
 cask "warden" do
-  version "3.1.2"
-  sha256 "dfe1dfcea107e5f119d2e24fbdce146e978cafa5d62c3de5dad45ace201a48d0"
+  version "3.1.3"
+  sha256 "dada0275fb0b6a05b3b5c7d4d94dad448f2e0be82be48d3bc507f4468021a31f"
 
   url "https://download.getwarden.org/Warden-#{version}.dmg"
   name "Warden"
-  desc "Lock keyboard, mouse and trackpad input while the screen stays visible"
+  desc "Menu bar screen locking utility"
   homepage "https://www.getwarden.org/"
 
   livecheck do
