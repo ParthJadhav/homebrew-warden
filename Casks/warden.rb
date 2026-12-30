@@ -1,6 +1,6 @@
 cask "warden" do
-  version "3.1.7"
-  sha256 "2ea58362dc8b03f43dbcd67ec7cb13f29764dea8b976141534056bad5883087a"
+  version "3.1.8"
+  sha256 "7354dedffc7371c674d1d8ddd3f301f6fda75b346d6cf337a5a9af8d84005fea"
 
   url "https://download.getwarden.org/Warden-#{version}.dmg"
   name "Warden"
